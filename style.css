@@ -1,0 +1,292 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f2e9f7;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+.navbar{
+    background:white;
+
+    box-shadow:
+    0 4px 20px rgba(0,0,0,.08);
+}
+
+.navbar-brand{
+font-weight:700;
+font-size:22px;
+}
+
+.nav-link{
+font-weight:500;
+margin-left:10px;
+}
+
+.btn-daftar{
+background:#8a2be2;
+color:white;
+border-radius:30px;
+padding:10px 25px;
+box-shadow:
+0 8px 20px rgba(138,43,226,.4);
+}
+
+/* HERO */
+
+.hero{
+padding:100px 0;
+background:#efe2f8;
+}
+
+.hero h1{
+font-size:65px;
+font-weight:800;
+line-height:1.1;
+color:#202940;
+}
+
+.hero span{
+color:#8a2be2;
+}
+
+.hero p{
+font-size:18px;
+color:#666;
+margin-top:25px;
+line-height:1.8;
+}
+
+.hero-btn{
+margin-top:30px;
+}
+
+.btn-purple{
+background:#8a2be2;
+color:white;
+padding:13px 30px;
+border-radius:40px;
+border:none;
+}
+
+.btn-outline-purple{
+border:2px solid #8a2be2;
+color:#8a2be2;
+padding:13px 30px;
+border-radius:40px;
+}
+
+.hero-image{
+background:white;
+border-radius:30px;
+padding:20px;
+box-shadow:0 10px 30px rgba(138,43,226,.2);
+}
+
+.hero-image img{
+width:100%;
+border-radius:20px;
+}
+
+/* SECTION TITLE */
+
+.section-title{
+font-size:45px;
+font-weight:800;
+text-align:center;
+margin-bottom:10px;
+color:#222;
+}
+
+.section-title span{
+color:#8a2be2;
+}
+
+.section-subtitle{
+text-align:center;
+color:#666;
+margin-bottom:50px;
+}
+
+/* INFO */
+
+.info-card{
+    background:#fff;
+    border-radius:25px;
+    padding:40px 20px;
+
+    min-height:260px; /* tinggi semua card */
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(180,70,255,.18);
+
+    transition:.3s;
+}
+
+.info-card h4{
+    min-height:50px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-top:20px;
+}
+
+.info-card p{
+    min-height:70px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.info-card:hover{
+transform:translateY(-8px);
+
+    box-shadow: 0 20px 40px rgba(180, 70, 255, 0.30);
+}
+
+.info-card i{
+    width:70px;
+    height:70px;
+    line-height:70px;
+    border-radius:50%;
+    background:#8a2be2;
+    color:white;
+
+    box-shadow:
+    0 8px 20px rgba(138,43,226,.35);
+}
+
+.icon-circle{
+width:90px;
+height:90px;
+background:#8a2be2;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+margin:auto;
+color:white;
+font-size:35px;
+margin-bottom:20px;
+}
+
+/* PRODI */
+
+.prodi-card{
+    background:#fff;
+    border-radius:25px;
+    padding:40px 20px;
+    text-align:center;
+    height:220px; /* samakan tinggi */
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    transition:.3s;
+}
+
+.prodi-card{
+    background:white;
+    border-radius:25px;
+    padding:40px 20px;
+    
+    box-shadow:
+    0 15px 35px rgba(0,0,0,0.08);
+    
+    transition:0.3s;
+}
+
+.prodi-card:hover{
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 20px 40px rgba(138,43,226,.3);
+}
+.prodi-card i{
+    font-size:50px;
+    color:#8a2be2;
+    margin-bottom:20px;
+}
+
+.prodi-card h4{
+    min-height:60px; /* semua judul sama tinggi */
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+/* GALLERY */
+
+.gallery{
+background:white;
+padding:30px;
+border-radius:25px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.gallery img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:15px;
+}
+
+/* FOOTER */
+
+footer{
+background:#e8dcc0;
+padding:80px 0;
+margin-top:80px;
+}
+
+.social a{
+width:50px;
+height:50px;
+display:inline-flex;
+align-items:center;
+justify-content:center;
+border-radius:50%;
+background:black;
+color:white;
+margin-right:10px;
+text-decoration:none;
+}
+
+.floating{
+position:fixed;
+left:20px;
+bottom:20px;
+background:#8a2be2;
+color:white;
+padding:15px 25px;
+border-radius:40px;
+text-decoration:none;
+font-weight:600;
+z-index:999;
+box-shadow:0 10px 25px rgba(138,43,226,.4);
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:42px;
+}
+
+.section-title{
+font-size:32px;
+}
+
+}
